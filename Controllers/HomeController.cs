@@ -17,7 +17,7 @@ namespace simulation2.Controllers
 
         public async Task<IActionResult> Index()
         {
-            List<Workers> workers = await _context.Workers
+            List<Worker> workers = await _context.Workers
                 .Include(x => x.Rank)
                 .ToListAsync();
             return View(workers);

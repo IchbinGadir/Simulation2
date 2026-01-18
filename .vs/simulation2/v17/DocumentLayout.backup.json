@@ -1,82 +1,198 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\",
+  "WorkspaceRootPath": "C:\\Users\\user\\Simulation2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Migrations\\20260116134627_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260116134627_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Simulation2\\Migrations\\20260118173154_lohginVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260118173154_lohginVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Simulation2\\Migrations\\20260118172438_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260118172438_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Simulation2\\Migrations\\20260118142337_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260118142337_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\models\\workers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\workers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\models\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\simulation2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:simulation2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Migrations\\20260116133008_omeryan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260116133008_omeryan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Simulation2\\Migrations\\20260118121932_Nescafe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260118121932_Nescafe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\models\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\viewmodels\\worker\\createworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\viewmodels\\worker\\createworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\viewmodels\\worker\\updateworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\viewmodels\\worker\\updateworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\wwwroot\\assets\\vendor\\aos\\aos.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:wwwroot\\assets\\vendor\\aos\\aos.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\worker\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\worker\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\areas\\admin\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\rank\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\rank\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\rank\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\rank\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\utilities\\extensions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:utilities\\extensions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\controllers\\rankcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\controllers\\rankcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\rank\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\rank\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\tables.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:tables.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\classtime\\desktop\\task\\simulation2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\simulation2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:simulation2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\areas\\admin\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:areas\\admin\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|c:\\users\\user\\simulation2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E30AB9D0-2E14-482D-9A5C-BDA80F80B612}|simulation2.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,254 +202,606 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20260116134627_init.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Migrations\\20260116134627_init.cs",
-              "RelativeDocumentMoniker": "Migrations\\20260116134627_init.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Migrations\\20260116134627_init.cs",
-              "RelativeToolTip": "Migrations\\20260116134627_init.cs",
+              "DocumentIndex": 1,
+              "Title": "20260118173154_lohginVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Migrations\\20260118173154_lohginVM.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260118173154_lohginVM.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Migrations\\20260118173154_lohginVM.cs",
+              "RelativeToolTip": "Migrations\\20260118173154_lohginVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T13:46:27.996Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "20260116133008_omeryan.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Migrations\\20260116133008_omeryan.cs",
-              "RelativeDocumentMoniker": "Migrations\\20260116133008_omeryan.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Migrations\\20260116133008_omeryan.cs",
-              "RelativeToolTip": "Migrations\\20260116133008_omeryan.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T13:30:08.524Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Rank.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Models\\Rank.cs",
-              "RelativeDocumentMoniker": "Models\\Rank.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Models\\Rank.cs",
-              "RelativeToolTip": "Models\\Rank.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T13:12:57.534Z",
+              "WhenOpened": "2026-01-18T17:31:54.81Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Workers.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Models\\Workers.cs",
-              "RelativeDocumentMoniker": "Models\\Workers.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Models\\Workers.cs",
-              "RelativeToolTip": "Models\\Workers.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:44:02.288Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Models\\Base\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Models\\Base\\BaseEntity.cs",
-              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:06:30.916Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "_AdminLayout.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAgwB0AAABoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T11:57:15.637Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\_ViewImports.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\_ViewImports.cshtml",
+              "Title": "20260118172438_login.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Migrations\\20260118172438_login.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260118172438_login.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Migrations\\20260118172438_login.cs",
+              "RelativeToolTip": "Migrations\\20260118172438_login.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T11:41:15.431Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T17:24:38.297Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\_ViewStart.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T11:40:47.277Z",
+              "WhenOpened": "2026-01-18T17:22:36.582Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "simulation2",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\simulation2.csproj",
-              "RelativeDocumentMoniker": "simulation2.csproj",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\simulation2.csproj",
-              "RelativeToolTip": "simulation2.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABRAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-16T11:10:02.882Z",
+              "DocumentIndex": 2,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Account\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeToolTip": "ViewModels\\Account\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T17:14:19.305Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\DAL\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "DAL\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\DAL\\AppDbContext.cs",
-              "RelativeToolTip": "DAL\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAUAAAAAAAAAA==",
+              "Title": "20260118142337_register.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Migrations\\20260118142337_register.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260118142337_register.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Migrations\\20260118142337_register.cs",
+              "RelativeToolTip": "Migrations\\20260118142337_register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T11:06:26.022Z",
+              "WhenOpened": "2026-01-18T14:23:37.876Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAAEBAAAAAAAAAAAAAFUBAAAKAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Account\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeToolTip": "ViewModels\\Account\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T12:46:33.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "Controllers\\AccountController.cs*",
+              "ViewState": "AgIAAD0AAAAAAAAAAAA0wFIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T12:26:29.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB8AAABjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T10:32:12.34Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T10:30:07.806Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ScaffoldingReadMe.txt",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\ScaffoldingReadMe.txt",
-              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\ScaffoldingReadMe.txt",
-              "RelativeToolTip": "ScaffoldingReadMe.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-01-16T10:28:16.109Z",
+              "WhenOpened": "2026-01-18T12:36:20.309Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Views\\_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Views\\_ViewImports.cshtml",
               "RelativeToolTip": "Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-16T10:26:37.861Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-16T10:13:14.33Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T10:05:49.837Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAFgAAAAAAAAAAAAYwE4AAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T10:09:40.003Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwAsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-16T10:06:55.263Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\classtime\\Desktop\\Task\\simulation2\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T10:06:02.098Z",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T10:09:40.003Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T12:57:11.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T11:14:49.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOMCAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T10:05:49.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260118121932_Nescafe.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Migrations\\20260118121932_Nescafe.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260118121932_Nescafe.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Migrations\\20260118121932_Nescafe.cs",
+              "RelativeToolTip": "Migrations\\20260118121932_Nescafe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T12:19:32.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Rank.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Models\\Rank.cs",
+              "RelativeDocumentMoniker": "Models\\Rank.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Models\\Rank.cs",
+              "RelativeToolTip": "Models\\Rank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T13:12:57.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WorkerController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T14:03:22.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateWorkerVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T12:16:47.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateWorkerVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T12:16:49.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Models\\Worker.cs",
+              "RelativeToolTip": "Models\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:44:02.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T11:06:26.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "bootstrap.css.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+              "RelativeToolTip": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACCFgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:24.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T10:13:14.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "bootstrap-reboot.rtl.css.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+              "RelativeToolTip": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhDgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:18.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "bootstrap-reboot.rtl.min.css.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+              "RelativeToolTip": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABHEAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:20.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "bootstrap.bundle.min.js.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+              "RelativeDocumentMoniker": "wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+              "RelativeToolTip": "wwwroot\\admin\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABb2QAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:23.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "bootstrap-reboot.min.css.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+              "RelativeToolTip": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsEAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:17.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "bootstrap-reboot.css.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+              "RelativeToolTip": "wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhDgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:11.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "aos.js.map",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\aos\\aos.js.map",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\vendor\\aos\\aos.js.map",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\wwwroot\\assets\\vendor\\aos\\aos.js.map",
+              "RelativeToolTip": "wwwroot\\assets\\vendor\\aos\\aos.js.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABR0gAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-18T12:15:04.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T18:01:10.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T18:57:58.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:06:02.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAIsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T11:57:15.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:05:23.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Rank\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Rank\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Rank\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Rank\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:34:59.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Utilities\\Extensions\\Validator.cs",
+              "RelativeDocumentMoniker": "Utilities\\Extensions\\Validator.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Utilities\\Extensions\\Validator.cs",
+              "RelativeToolTip": "Utilities\\Extensions\\Validator.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB8AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T15:30:40.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Utilities\\Enums\\FileSize.cs",
+              "RelativeDocumentMoniker": "Utilities\\Enums\\FileSize.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Utilities\\Enums\\FileSize.cs",
+              "RelativeToolTip": "Utilities\\Enums\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T15:31:50.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T11:41:15.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Rank\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Rank\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Rank\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Rank\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T14:21:09.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RankController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Controllers\\RankController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\RankController.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Controllers\\RankController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\RankController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:19:16.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Rank\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Rank\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Rank\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Rank\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T14:59:18.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:30:07.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:06:30.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "tables.html",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\tables.html",
+              "RelativeDocumentMoniker": "tables.html",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\tables.html",
+              "RelativeToolTip": "tables.html",
+              "ViewState": "AgIAAHEBAAAAAAAAAAAwwH8BAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-16T14:23:06.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T11:40:47.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "simulation2.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\simulation2.csproj",
+              "RelativeDocumentMoniker": "simulation2.csproj",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\simulation2.csproj",
+              "RelativeToolTip": "simulation2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T11:10:02.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAA0BAAAAAAAAAIBJwFUBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T10:32:12.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\user\\Simulation2\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\user\\Simulation2\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-16T10:28:16.109Z"
             }
           ]
         }

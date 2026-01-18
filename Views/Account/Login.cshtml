@@ -1,0 +1,49 @@
+﻿@using simulation2.ViewModels.Account
+@model LoginVM
+
+
+
+
+<main class="main-content">
+    <section class="register-section">
+        <div class="container">
+            <div class="row justify-content-center align-items-center min-vh-100">
+                <div class="col-lg-5 col-md-7 col-sm-10">
+
+
+                    <div class="card p-4 shadow border rounded-3">
+                        <h2 class="text-center mb-3">Login</h2>
+
+
+                        <form method="post">
+                            <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2"></div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Email Or Username</label>
+                                <input asp-for="UserNameOrEmail" class="form-control border rounded-2" placeholder="Email Or Username" />
+                                <span asp-validation-for="UserNameOrEmail" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <input asp-for="Password" type="password" class="form-control border rounded-2" placeholder="Password" />
+                                <span asp-validation-for="Password" class="text-danger small"></span>
+                            </div>
+
+                            <div class="d-grid mt-3">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    Login
+                                </button>
+                            </div>
+
+
+                        </form>
+
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

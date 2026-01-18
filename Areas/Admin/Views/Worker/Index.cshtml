@@ -1,0 +1,56 @@
+﻿@model List<Worker>
+
+<div class="container-fluid">
+
+    <!-- Page Heading -->
+    <h1 class="h3 mb-2 text-gray-800">Worker Table</h1>
+    <p class="mb-4">
+        DataTables is a third party plugin that is used to generate the demo table below.
+        For more information about DataTables, please visit the <a target="_blank"
+                                                                   href="https://datatables.net">official DataTables documentation</a>.
+    </p>
+
+    <!-- DataTales Example -->
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Worker Table</h6>
+            <a asp-area="Admin" asp-controller="Worker" asp-action="Create" class="btn btn-secondary">Create</a>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Rank</th>
+                            <th>image</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (Worker worker in Model)
+                        {
+                            <tr>
+                                <td>@worker.Id</td>
+                                <td>@worker.Name</td>
+                                <td>@worker.Rank.Name</td>
+                                <td>
+                                    <img src="~/assets/img/@worker.Img?" style="width:120px; height:120px object-fit=cover">
+                                </td>
+                                <td>
+                                    <a asp-area="Admin" asp-controller="Worker" asp-action="Edit" asp-route-id="@worker.Id" class="btn btn-primary">Edit</a>
+                                    <a asp-area="Admin" asp-controller="Worker" asp-action="Delete" asp-route-id="@worker.Id" class="btn btn-danger">Delete</a>
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- /.container-fluid -->
+</div>

@@ -5,7 +5,7 @@
 namespace simulation2.Migrations
 {
     /// <inheritdoc />
-    public partial class omeryan : Migration
+    public partial class login : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)

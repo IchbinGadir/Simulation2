@@ -2,7 +2,7 @@
 
 namespace simulation2.Models;
 
-public class Workers : BaseEntity
+public class Worker : BaseEntity
 {
     public string Img { get; set; }
     public string Name { get; set; }

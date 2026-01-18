@@ -1,0 +1,24 @@
+﻿@model UpdateWorkerVM
+
+<form method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" class="form-control" placeholder="Enter Name">
+        <span asp-validation-for="Name"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="RankId">Name</label>
+        <select class="form-control"
+                asp-for="RankId"
+                asp-items="@(new SelectList(Model.Ranks, "Id", "Name"))">
+            <option value="">Select Rank</option>
+        </select>
+        <span asp-validation-for="RankId"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="ImageFile">Image</label>
+        <input asp-for="ImageFile" class="form-control">
+        <span asp-validation-for="ImageFile"></span>
+    </div>
+    <button type="submit" class="btn btn-primary" asp-action="Edit">Submit</button>
+</form>
